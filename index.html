@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio | 24f2001882</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 50px 60px;
+      max-width: 720px;
+      width: 100%;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f093fb, #f5576c);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      margin: 0 auto 24px;
+      box-shadow: 0 8px 30px rgba(240,147,251,0.4);
+    }
+    h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 8px; }
+    .subtitle {
+      color: #b0b8d0;
+      font-size: 1rem;
+      margin-bottom: 30px;
+    }
+    .email-box {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 14px 24px;
+      display: inline-block;
+      margin-bottom: 36px;
+      font-size: 0.95rem;
+      color: #a78bfa;
+      letter-spacing: 0.5px;
+    }
+    .section-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+    .skill {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      border-radius: 30px;
+      padding: 6px 18px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 36px;
+      text-align: left;
+    }
+    .project {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .project h3 { font-size: 0.95rem; margin-bottom: 4px; color: #e2e8f0; }
+    .project p { font-size: 0.78rem; color: #94a3b8; }
+    .footer {
+      margin-top: 30px;
+      font-size: 0.78rem;
+      color: #4b5563;
+    }
+    @media (max-width: 500px) {
+      .card { padding: 30px 20px; }
+      .projects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">🎓</div>
+    <h1>IIT Madras Student</h1>
+    <p class="subtitle">Data Science & Programming · BS Degree Programme</p>
+
+    <div class="email-box">
+      📧 <!--email_off-->24f2001882@ds.study.iitm.ac.in<!--/email_off-->
+    </div>
+
+    <div class="section-title">Skills</div>
+    <div class="skills">
+      <span class="skill">Python</span>
+      <span class="skill">Data Science</span>
+      <span class="skill">Machine Learning</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Git & GitHub</span>
+      <span class="skill">Linux / Bash</span>
+      <span class="skill">Statistics</span>
+      <span class="skill">JavaScript</span>
+    </div>
+
+    <div class="section-title">Projects</div>
+    <div class="projects">
+      <div class="project">
+        <h3>🔍 Config Merge Analyzer</h3>
+        <p>Three-way merge conflict detection for DevOps configuration files</p>
+      </div>
+      <div class="project">
+        <h3>🕵️ Git Time Travel</h3>
+        <p>Production incident investigation using Git history analysis</p>
+      </div>
+      <div class="project">
+        <h3>📊 Terminal Recorder</h3>
+        <p>Asciinema-based terminal session documentation for team tutorials</p>
+      </div>
+      <div class="project">
+        <h3>☁️ Cloud DevOps</h3>
+        <p>Automated CI/CD pipelines and infrastructure-as-code workflows</p>
+      </div>
+    </div>
+
+    <div class="section-title">About</div>
+    <p style="color:#94a3b8; font-size:0.9rem; line-height:1.7; margin-bottom:20px;">
+      Pursuing a BS in Data Science at IIT Madras. Passionate about solving real-world problems
+      through data, automation, and clean code. Currently exploring DevOps practices,
+      machine learning pipelines, and full-stack development.
+    </p>
+
+    <div class="footer">
+      Built with ❤️ · Hosted on GitHub Pages · IIT Madras BS Programme
+    </div>
+  </div>
+</body>
+</html>
